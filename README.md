@@ -324,8 +324,8 @@ details.
   Dhananjay Gupta   Documentation and `gdhananjay561-gupta`    `gdhananjay561@gmail.com`
                     Testing                                    
 
-  Pankaj Kumhar     Student           `kumhaarpankaj52-hub`    `kumharpankaj52@gmail.com`
-                    Management                                 
+  Pankaj Kumhar     Student Management  `kumhaarpankaj52-hub`    `kumharpankaj52@gmail.com`
+                                  
   ----------------------------------------------------------------------------------------------
 
 > Verify all GitHub usernames, email addresses, and role assignments
