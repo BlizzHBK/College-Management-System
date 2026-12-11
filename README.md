@@ -371,13 +371,6 @@ Contributions from project team members are welcome.
 Follow the team's agreed coding style and avoid committing generated
 executable files, local credentials, or temporary build artifacts.
 
-## License
-
-License: `<CHOOSE_A_LICENSE>`
-
-Add a `LICENSE` file to the repository once the project team has
-selected a license. Do not claim a license until it has been chosen.
-
 ## Contact
 
 For project-related questions or collaboration:
