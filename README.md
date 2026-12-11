@@ -27,7 +27,6 @@ departments, and employees.
 -   [Responsibilities](#responsibilities)
 -   [Future Enhancements](#future-enhancements)
 -   [Contributing](#contributing)
--   [License](#license)
 -   [Contact](#contact)
 
 ------------------------------------------------------------------------
